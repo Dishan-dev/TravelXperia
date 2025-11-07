@@ -1,0 +1,84 @@
+2025-11-04T15:53:57+01:00 - Exception: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'subtitle' in 'field list'
+Trace:
+#0 C:\xampp\htdocs\blog\src\create_post.php(159): PDOStatement->execute(Array)
+#1 {main}
+SQL: INSERT INTO blogPost (title, subtitle, content, user_id) VALUES (?, ?, ?, ?)
+Values: ["f","lef","erfwd",6]
+
+2025-11-04T20:27:47+01:00 - Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`blog_db`.`posts`, CONSTRAINT `posts_ibfk_1` FOREIGN KEY (`id`) REFERENCES `user` (`id`) ON DELETE CASCADE)
+Trace:
+#0 C:\xampp\htdocs\blog\src\create_post.php(159): PDOStatement->execute(Array)
+#1 {main}
+SQL: INSERT INTO posts (title, subtitle, content, image, images, tags, slug, location, read_time, user_id, published) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Values: ["sdf","sdfsfs","dsdfssfs","\/uploads\/cover_1762284467_cfdf6570b6a6.png","[\"\\\/uploads\\\/img_1762284467_0_ae93869d.png\"]","fd",null,"fssefss",4,6,1]
+
+2025-11-04T20:32:54+01:00 - Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`blog_db`.`posts`, CONSTRAINT `posts_ibfk_1` FOREIGN KEY (`id`) REFERENCES `user` (`id`) ON DELETE CASCADE)
+Trace:
+#0 C:\xampp\htdocs\blog\src\create_post.php(159): PDOStatement->execute(Array)
+#1 {main}
+SQL: INSERT INTO posts (title, subtitle, content, image, images, tags, slug, location, read_time, user_id, published) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Values: ["lkhjslifd","xdkn","zdzds","\/uploads\/cover_1762284773_75a42159fa12.png","[\"\\\/uploads\\\/img_1762284773_0_d75b936d.png\"]","lkdsmmf",null,"ldkf",4,6,1]
+
+2025-11-04T20:34:48+01:00 - Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`blog_db`.`posts`, CONSTRAINT `posts_ibfk_1` FOREIGN KEY (`id`) REFERENCES `user` (`id`) ON DELETE CASCADE)
+Trace:
+#0 C:\xampp\htdocs\blog\src\create_post.php(159): PDOStatement->execute(Array)
+#1 {main}
+SQL: INSERT INTO posts (title, subtitle, content, image, images, tags, slug, location, read_time, user_id, published) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Values: ["lkhjslifd","xdkn","zdzds","\/uploads\/cover_1762284888_2de52ea1d3c0.png","[\"\\\/uploads\\\/img_1762284888_0_cee2df93.png\"]","lkdsmmf",null,"ldkf",4,6,1]
+
+2025-11-04T20:36:26+01:00 - Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`blog_db`.`posts`, CONSTRAINT `posts_ibfk_1` FOREIGN KEY (`id`) REFERENCES `user` (`id`) ON DELETE CASCADE)
+Trace:
+#0 C:\xampp\htdocs\blog\src\create_post.php(159): PDOStatement->execute(Array)
+#1 {main}
+SQL: INSERT INTO posts (title, subtitle, content, image, images, tags, slug, location, read_time, user_id, published) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Values: ["lkhjslifd","xdkn","zdzds","\/uploads\/cover_1762284986_87538c0d1ffb.jpg","[\"\\\/uploads\\\/img_1762284986_0_7c6aa646.png\"]","lkdsmmf",null,"ldkf",4,6,1]
+
+2025-11-04T20:36:56+01:00 - Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`blog_db`.`posts`, CONSTRAINT `posts_ibfk_1` FOREIGN KEY (`id`) REFERENCES `user` (`id`) ON DELETE CASCADE)
+Trace:
+#0 C:\xampp\htdocs\blog\src\create_post.php(159): PDOStatement->execute(Array)
+#1 {main}
+SQL: INSERT INTO posts (title, subtitle, content, image, images, tags, slug, location, read_time, user_id, published) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Values: ["dgfd","dfgdf","dfgfsfs","\/uploads\/cover_1762285016_1d42b024e9d3.png","[\"\\\/uploads\\\/img_1762285016_0_d89d1682.png\"]","fgsf",null,"dgff",4,6,1]
+
+2025-11-04T20:57:37+01:00 - Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`blog_db`.`posts`, CONSTRAINT `posts_ibfk_1` FOREIGN KEY (`id`) REFERENCES `user` (`id`) ON DELETE CASCADE)
+Trace:
+#0 C:\xampp\htdocs\blog\src\create_post.php(151): PDOStatement->execute(Array)
+#1 {main}
+SQL: INSERT INTO posts (title, subtitle, content, image, images, tags, slug, location, read_time, user_id, published, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())
+Values: ["dgfd","dfgdf","dfgfsfs","\/uploads\/cover_1762286257_4a69f4573138.png","[\"\\\/uploads\\\/img_1762286257_0_e5b96f26.png\"]","fgsf",null,"dgff",4,6,1]
+
+2025-11-04T20:58:07+01:00 - Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`blog_db`.`posts`, CONSTRAINT `posts_ibfk_1` FOREIGN KEY (`id`) REFERENCES `user` (`id`) ON DELETE CASCADE)
+Trace:
+#0 C:\xampp\htdocs\blog\src\create_post.php(151): PDOStatement->execute(Array)
+#1 {main}
+SQL: INSERT INTO posts (title, subtitle, content, image, images, tags, slug, location, read_time, user_id, published, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())
+Values: ["xvdv","zdfszd","dfxd","\/uploads\/cover_1762286287_5c4b4db8a5f4.png","[\"\\\/uploads\\\/img_1762286287_0_39585e08.png\"]","sdfs",null,"sdfsfsdfs",4,6,1]
+
+2025-11-04T21:06:40+01:00 - Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`blog_db`.`posts`, CONSTRAINT `posts_ibfk_1` FOREIGN KEY (`id`) REFERENCES `user` (`id`) ON DELETE CASCADE)
+Trace:
+#0 C:\xampp\htdocs\blog\src\create_post.php(151): PDOStatement->execute(Array)
+#1 {main}
+SQL: INSERT INTO posts (title, subtitle, content, image, images, tags, slug, location, read_time, user_id, published, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())
+Values: ["xvdv","zdfszd","dfxd",null,null,"sdfs",null,"sdfsfsdfs",4,6,1]
+
+2025-11-04T21:06:51+01:00 - Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`blog_db`.`posts`, CONSTRAINT `posts_ibfk_1` FOREIGN KEY (`id`) REFERENCES `user` (`id`) ON DELETE CASCADE)
+Trace:
+#0 C:\xampp\htdocs\blog\src\create_post.php(151): PDOStatement->execute(Array)
+#1 {main}
+SQL: INSERT INTO posts (title, subtitle, content, image, images, tags, slug, location, read_time, user_id, published, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())
+Values: ["xvdv","zdfszd","dfxd",null,null,"sdfs",null,"sdfsfsdfs",4,6,1]
+
+2025-11-04T21:07:04+01:00 - Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`blog_db`.`posts`, CONSTRAINT `posts_ibfk_1` FOREIGN KEY (`id`) REFERENCES `user` (`id`) ON DELETE CASCADE)
+Trace:
+#0 C:\xampp\htdocs\blog\src\create_post.php(151): PDOStatement->execute(Array)
+#1 {main}
+SQL: INSERT INTO posts (title, subtitle, content, image, images, tags, slug, location, read_time, user_id, published, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())
+Values: ["xvdv","zdfszd","dfxd",null,null,"sdfs",null,"sdfsfsdfs",4,6,1]
+
+2025-11-04T21:09:32+01:00 - Exception: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`blog_db`.`posts`, CONSTRAINT `posts_ibfk_1` FOREIGN KEY (`id`) REFERENCES `user` (`id`) ON DELETE CASCADE)
+Trace:
+#0 C:\xampp\htdocs\blog\src\create_post.php(151): PDOStatement->execute(Array)
+#1 {main}
+SQL: INSERT INTO posts (title, subtitle, content, image, images, tags, slug, location, read_time, user_id, published, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())
+Values: ["sdgf","xfvdxf","dfsfsf","\/uploads\/cover_1762286972_5b4217c6ab45.png","[\"\\\/uploads\\\/img_1762286972_0_493f7520.png\"]","sdf",null,"dxfd",4,6,1]
+
